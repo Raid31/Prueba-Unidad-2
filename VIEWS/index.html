@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario para FANS de twenty one pilots</title>
+</head>
+<body>
+<h1>Bienvenido al Clique</h1>
+
+    <form action="/submit" method="post">
+        <label for="name">Nombre: </label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="cancion_favorita">Canción Favorita: </label>
+        <input type="text" id="cancion_favorita" name="cancion_favorita"><br><br>
+
+        <div>
+            <p>¿Cuál es tu album favorito?</p>
+            <input type="radio" id="vessel" name="album_favorito" value="Vessel">
+            <label for="vessel">Vessel</label><br>
+
+            <input type="radio" id="blurryface" name="album_favorito" value="Blurryface">
+            <label for="blurryface">Blurryface</label><br>
+
+            <input type="radio" id="trench" name="album_favorito" value="Trench">
+            <label for="trench">Trench</label><br>
+
+            <input type="radio" id="scaled_and_Icy" name="album_favorito" value="Scaled and Icy">
+            <label for="scaled_and_Icy">Scaled and Icy</label><br>
+
+            <input type="radio" id="clancy" name="album_favorito" value="Clancy">
+            <label for="clancy">Clancy</label><br>
+
+            <input type="radio" id="breach" name="album_favorito" value="Breach">
+            <label for="breach">Breach</label><br>
+        </div>
+
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
+
