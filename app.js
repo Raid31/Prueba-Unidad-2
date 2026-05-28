@@ -24,7 +24,7 @@ const db = mysql.createConnection({
     host: 'localhost',
     user: 'root',
     password: '',
-    database: 'top_fans_db'
+    database: 'top_fans'
 });
 
 db.connect((err) => {
@@ -58,7 +58,7 @@ app.post('/submit', (req, res) => {
         return res.send('El nombre y la canción no pueden estar vacíos. <a href="/">Volver</a>');
     }
 
-    const sql = 'INSERT INTO fans (nombre, cancion_favorita, album_favorito) VALUES (?, ?, ?)';
+    const sql = 'INSERT INTO fans (nombre, cancion_fav, album_favorito) VALUES (?, ?, ?)';
     db.query(sql, [nombre, cancion, album], (err, result) => {
         if (err) {
             res.send('Ocurrió un error al guardar en la base de datos.');
